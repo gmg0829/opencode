@@ -1,0 +1,29 @@
+{
+  "name": "opencode",
+  "version": "1.0.0",
+  "description": "TypeScript MySQL CRUD Operations",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "test": "ts-node src/test.ts",
+    "build": "tsc",
+    "dev": "ts-node --watch src/index.ts"
+  },
+  "keywords": [
+    "typescript",
+    "mysql",
+    "crud",
+    "database"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
